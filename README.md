@@ -19,3 +19,5 @@ Purple Team specialist — I think like an attacker and defend like a blue teame
 
 ---
 
+
+
