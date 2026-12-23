@@ -18,4 +18,3 @@
 Purple Team specialist — I think like an attacker and defend like a blue teamer. I build production-grade security labs, develop offensive tools, and document real-world attack-defense scenarios. Currently focused on AD exploitation, SIEM deployment, and enterprise network hardening.
 
 ---
-
